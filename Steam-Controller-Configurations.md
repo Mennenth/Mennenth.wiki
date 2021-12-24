@@ -1,4 +1,4 @@
-# Here is a list of games
+# Here Are Some Games I Have Made Configurations For
 
 * Hollow Knight
 * Dark Souls (franchise)
